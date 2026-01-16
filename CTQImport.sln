@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ctq-backend", "ctq-backend", "{BC81D50A-72A5-8DFE-6E6A-7CB1CD08F222}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CtqApi", "ctq-backend\CtqApi.csproj", "{D2EFE082-4865-77FE-02C5-1FB50390C3A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2EFE082-4865-77FE-02C5-1FB50390C3A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2EFE082-4865-77FE-02C5-1FB50390C3A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2EFE082-4865-77FE-02C5-1FB50390C3A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2EFE082-4865-77FE-02C5-1FB50390C3A1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D2EFE082-4865-77FE-02C5-1FB50390C3A1} = {BC81D50A-72A5-8DFE-6E6A-7CB1CD08F222}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AA980B9F-68F6-4E7F-AD48-DC0700B1D371}
+	EndGlobalSection
+EndGlobal
